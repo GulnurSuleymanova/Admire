@@ -151,6 +151,32 @@ const Home = () => {
         </div>
 
       </section>
+      <section className="container mx-auto px-6 py-12 lg:flex lg:items-center lg:gap-12">
+        <div className="lg:w-1/2 flex flex-col gap-6">
+          <h2 className="text-3xl lg:text-4xl font-bold text-gray-800">
+            Chic Petal Perfection
+          </h2>
+
+          <p className="text-gray-600 text-lg leading-relaxed">
+            Jewelry is favored by both men and women because it shows luxury & own aesthetic taste, affirming position…
+          </p>
+
+        </div>
+
+        <div className="lg:w-1/2 mt-8 lg:mt-0">
+          <a
+            href="https://adena.wpbingosite.com/shop/"
+            className="block overflow-hidden rounded-xl shadow-xl hover:scale-105 transform transition duration-500"
+          >
+            <img
+              src="https://adena.wpbingosite.com/wp-content/uploads/2024/04/banner-9.jpg"
+              alt="Banner Image"
+              className="w-full h-auto object-cover"
+            />
+          </a>
+        </div>
+      </section>
+
     </>
 
   );
